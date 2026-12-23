@@ -18,6 +18,10 @@ type: Bug
 
 <!-- Optional. Say whether it is confirmed or a guess. -->
 
+## To check first
+
+<!-- Optional. Open questions that can change the plan. -->
+
 ## Done when
 
 <!-- Results that can be checked. -->
