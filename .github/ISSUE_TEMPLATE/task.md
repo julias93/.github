@@ -8,10 +8,6 @@ type: Task
 
 <!-- Why this work is needed. -->
 
-## To check first
-
-<!-- Optional. Open questions that can change the plan. -->
-
 ## Done when
 
 <!-- Results that can be checked. -->
